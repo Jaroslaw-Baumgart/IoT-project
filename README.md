@@ -80,28 +80,28 @@ const response = await fetch("http://192.168.0.5/website/getMeasurement.php");
 
 ## 📷 Screenshots
 
-![Main](/IoT-project/screenshots/main-1.jpg)
+![Main](screenshots/main-1.jpg)
 _Main page._
 
-![Sense hat overlay](/IoT-project/screenshots/sense.jpg)
+![Sense hat overlay](screenshots/sense.jpg)
 _Sense hat overlay._
 
-![RPY graphs1](/IoT-project/screenshots/pitch-1.jpg)
+![RPY graphs1](screenshots/pitch-1.jpg)
 _RPY graphs pitch._
 
-![RPY graphs2](/IoT-project/screenshots/roll-1.jpg)
+![RPY graphs2](screenshots/roll-1.jpg)
 _RPY graphs roll._
 
-![RPY graphs3](/IoT-project/screenshots/yaw-1.jpg)
+![RPY graphs3](screenshots/yaw-1.jpg)
 _RPY graphs yaw._
 
-![Sensors graphs1](/IoT-project/screenshots/temperature-1.jpg)
+![Sensors graphs1](screenshots/temperature-1.jpg)
 _Sensors graphs temperature._
 
-![Sensors graphs2](/IoT-project/screenshots/humidity-1.jpg)
+![Sensors graphs2](screenshots/humidity-1.jpg)
 _Sensors graphs humidity._
 
-![Sensors graphs3](/IoT-project/screenshots/pressure-1.jpg)
+![Sensors graphs3](screenshots/pressure-1.jpg)
 _Sensors graphs pressure._
 
 ![Output manager1](screenshots/output-1.jpg)
