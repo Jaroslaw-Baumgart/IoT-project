@@ -1,0 +1,35 @@
+.container-sensor {
+  height: 90vh;
+  width: 100vw;
+  margin-top: 100px;
+  margin-left: 20px;
+}
+
+.graph-btn {
+  border: 1px solid;
+  border-color: black;
+  padding: 1em;
+  font-size: 1em;
+  font-family: inherit;
+  background-color: white;
+  cursor: pointer;
+  color: black;
+  border: 4px solid;
+  border-color: black;
+  border-radius: 10px;
+  font-weight: bold;
+  margin: 2px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 150%;
+  height: 20vh;
+}
+
+.plot {
+  display: flex;
+  justify-content: center;
+}

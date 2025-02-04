@@ -1,0 +1,34 @@
+.swiper {
+  width: 60%;
+  height: 70%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+}
+
+.swiper-slide h1 {
+  color: black;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+  background-color: white;
+  border-radius: 10px;
+  width: 50%;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper-button-next {
+  color: white;
+}
+
+.swiper-button-prev {
+  color: white;
+}

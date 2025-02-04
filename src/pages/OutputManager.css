@@ -1,0 +1,90 @@
+.container-output {
+  height: 80vh;
+  width: 100vw;
+  margin-top: 100px;
+}
+
+.led {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40vh;
+  width: 100vw;
+  margin-top: 200px;
+}
+
+.matric-button {
+  border: 1px solid;
+  border-color: black;
+  padding: 1em;
+  font-size: 1em;
+  font-family: inherit;
+  background-color: white;
+  cursor: pointer;
+}
+
+.sliders-container {
+  display: flex;
+  justify-content: center;
+}
+
+#sliders {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: auto;
+  background-color: white;
+  border: 4px solid;
+  border-color: black;
+  border-radius: 25px;
+  padding: 20px;
+}
+
+.rgb-slider {
+  width: 400px;
+  height: 5px;
+  background: #a5a5a5;
+  outline: none;
+  margin-left: 10px;
+}
+
+.clear-led {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.led-preview {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 4px solid;
+  border-color: black;
+  height: 80px;
+  width: 80px;
+  margin-left: 20px;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.matrix-button {
+  border: 1px solid;
+  border-color: black;
+  padding: 1em;
+  font-size: 1em;
+  font-family: inherit;
+  background-color: white;
+  cursor: pointer;
+  color: black;
+  border: 4px solid;
+  border-color: black;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.slider-label {
+  color: black;
+  font-weight: bold;
+}
