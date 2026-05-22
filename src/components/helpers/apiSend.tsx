@@ -9,7 +9,7 @@ type ApiData = {
 
 export const sendToApi = async (data: ApiData): Promise<void> => {
   try {
-    const response = await fetch("http://192.168.0.5/website/GetMatrix.php", {
+    const response = await fetch("http://192.168.0.19/website/GetMatrix.php", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

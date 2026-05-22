@@ -1,35 +1,80 @@
 .container-sensor {
-  height: 90vh;
+  min-height: 90vh;
   width: 100vw;
-  margin-top: 100px;
-  margin-left: 20px;
+  margin-top: 0;
+  margin-left: 0;
+  padding-top: 80px;
 }
 
 .graph-btn {
-  border: 1px solid;
-  border-color: black;
+  border: 4px solid black;
   padding: 1em;
   font-size: 1em;
   font-family: inherit;
   background-color: white;
   cursor: pointer;
   color: black;
-  border: 4px solid;
-  border-color: black;
   border-radius: 10px;
   font-weight: bold;
   margin: 2px;
+  transition: all 0.3s ease;
+}
+
+.graph-btn.active {
+  background-color: black;
+  color: white;
+  border-color: black;
 }
 
 .buttons {
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
-  width: 150%;
-  height: 20vh;
+  width: 90%;
+  height: auto;
+  padding: 1rem 2rem;
+  gap: 0.5rem;
 }
 
 .plot {
   display: flex;
   justify-content: center;
+  width: 100%;
+  padding: 1rem;
+}
+
+@media (max-width: 768px) {
+  .container-sensor {
+    padding-top: 70px;
+  }
+  
+  .graph-btn {
+    padding: 0.8em;
+    font-size: 0.9em;
+  }
+  
+  .buttons {
+    padding: 0.8rem 1.5rem;
+    gap: 0.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container-sensor {
+    padding-top: 60px;
+  }
+  
+  .graph-btn {
+    padding: 0.6em;
+    font-size: 0.8em;
+  }
+  
+  .buttons {
+    padding: 0.5rem 1rem;
+    gap: 0.3rem;
+  }
+  
+  .plot {
+    padding: 0.5rem;
+  }
 }

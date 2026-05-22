@@ -26,7 +26,7 @@ const Swiperr: React.FC = () => {
     const fetchData = async () => {
       try {
         const response = await fetch(
-          "http://192.168.0.5/website/getMeasurement.php"
+          "http://192.168.0.19/website/getMeasurement.php"
         );
         if (!response.ok) {
           throw new Error("Failed to fetch data from API");
