@@ -1,124 +1,86 @@
-# 📌 Internet of Things Project (IoT-Project)
+# IoT Dashboard
 
-This is a refined and rewritten version of my university project from the 7th semester of Automation and Robotics at Poznań University of Technology.
+A web dashboard for monitoring sensor readings and controlling an 8×8 RGB LED matrix.
 
-## 🎯 Project Overview
+Originally developed as a university project during my Automation and Robotics studies at Poznań University of Technology. I later rebuilt the frontend from vanilla JavaScript using React and TypeScript.
 
-The main goal of this project is to create a web application capable of:
+The application was designed to communicate with a Raspberry Pi Sense HAT emulator or a compatible device through an HTTP API. The repository includes a small PHP backend that generates simulated sensor readings for testing without hardware.
 
-- Managing **real-time input data** (sensor readings).
-- Controlling **outputs**, such as driving an LED matrix.
+## Features
 
-The application connects to a server hosted via XAMPP software. In this setup:
+- Display temperature, humidity, pressure, and orientation (pitch, roll, yaw).
+- Visualize sensor readings on continuously updated charts.
+- Monitor joystick input.
+- Control individual LEDs on an 8×8 matrix using RGB sliders.
+- Clear the LED matrix.
+- Exchange sensor data and LED matrix commands through an HTTP API.
 
-- The server provides simulated API files to emulate real hardware communication.
-- The server configuration was not part of my responsibility, but the application is designed to seamlessly interact with a specified server address in the helper configuration.
-- This enables the app to control either an emulator or a real microcontroller, which was a key requirement for passing my part of the project.
+## Tech Stack
 
-The project was originally written in a highly amateur form using plain HTML, CSS, and JavaScript. It has been restructured and rewritten using modern technologies like **React** and **TypeScript**. This rewrite serves to:
+- **Frontend:** React, TypeScript, Vite, CSS
+- **Charts:** Plotly.js
+- **Routing:** React Router
+- **Backend simulation:** PHP, Apache (XAMPP)
 
-1. Demonstrate my ability to work with professional frameworks and tools.
-2. Showcase my skills in organizing project files and maintaining clean code.
+## Screenshots
 
-## 🛠️ Technologies
+### Dashboard
 
-The project was developed using the following tools and technologies:
+![Dashboard](screenshots/main-1.jpg)
 
-- **Frontend**: Vite, React, TypeScript, CSS.
-- **Backend**: XAMPP (used for hosting server-side simulated APIs).
-- **Other tools**: Raspberry Pi emulator, custom libraries, and APIs.
+### Sense HAT monitoring
 
-## 🚀 Features
+![Sense HAT](screenshots/sense.jpg)
 
-- **Real-time data management** from connected sensors.
-- **Output control**, allowing dynamic manipulation of an LED matrix.
-- Configurable server address for seamless integration with simulators or real microcontrollers.
-- Clean and modern architecture using React and TypeScript.
+### Sensor charts
 
-## 🏗️ Installation and Setup
+![Sensor charts](screenshots/temperature-1.jpg)
 
-### 🔹 Frontend Setup
+### Orientation charts
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Jaroslaw-Baumgart/IoT-project
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd IoT-project
-   ```
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
-4. Run the development server:
-   ```bash
-   npm run dev
-   ```
+![Orientation charts](screenshots/pitch-1.jpg)
 
-### 🔹 Backend Setup (XAMPP)
+### LED matrix control
 
-1. Download and install [XAMPP](https://www.apachefriends.org/index.html).
-2. Start **Apache** from the XAMPP Control Panel.
-3. Place the backend API files (IoT-project\xampp) inside the `htdocs` directory of your XAMPP installation.
-4. Configure Apache to Run on a Specific IP
-5. Restart Apache
-6. Verify Backend Accessibility
-   Open a web browser and navigate to:
+![LED matrix](screenshots/output-1.jpg)
 
-```
-   http://192.168.0.5/website/getMeasurement.php
+## Running Locally
+
+### Frontend
+
+Clone the repository and install the dependencies:
+
+```bash
+git clone https://github.com/Jaroslaw-Baumgart/IoT-project.git
+cd IoT-project
+npm install
+npm run dev
 ```
 
-## ⚙️ Configuration
+### Mock API
 
-If your IP address is different, make sure to update it in all relevant files inside the helpers folder:
+The included PHP scripts provide simulated sensor data and handle LED matrix commands.
 
-```javascript
-const response = await fetch("http://192.168.0.5/website/getMeasurement.php");
-```
+1. Install XAMPP and start Apache.
+2. Copy the contents of `xampp/` into a `website` directory under Apache's `htdocs` folder.
+3. Update the API URLs in `src/components/helpers/apiFetch.tsx` and `src/components/helpers/apiSend.tsx` to match your Apache server.
 
-## 📷 Screenshots
+The application uses two endpoints:
 
-![Main](screenshots/main-1.jpg)
-_Main page._
+| Endpoint | Method | Purpose |
+|---|---|---|
+| `getMeasurement.php` | GET | Returns simulated sensor readings |
+| `GetMatrix.php` | POST | Saves an LED matrix command to `matrix.json` |
 
-![Sense hat overlay](screenshots/sense.jpg)
-_Sense hat overlay._
+The mock backend does not communicate with physical sensors or LEDs.
 
-![RPY graphs1](screenshots/pitch-1.jpg)
-_RPY graphs pitch._
+## Project Status
 
-![RPY graphs2](screenshots/roll-1.jpg)
-_RPY graphs roll._
+The application is functional but still needs further refactoring and code cleanup.
 
-![RPY graphs3](screenshots/yaw-1.jpg)
-_RPY graphs yaw._
+Planned improvements:
 
-![Sensors graphs1](screenshots/temperature-1.jpg)
-_Sensors graphs temperature._
-
-![Sensors graphs2](screenshots/humidity-1.jpg)
-_Sensors graphs humidity._
-
-![Sensors graphs3](screenshots/pressure-1.jpg)
-_Sensors graphs pressure._
-
-![Output manager1](screenshots/output-1.jpg)
-
-![Output manager2](screenshots/output2-1.jpg)  
-_Output manager-LED matrix control panel._
-
-![API - GET](screenshots/getMeasurement-1.jpg)  
-_API getMeasurement_
-
-![API - POST](screenshots/matrix2-1.jpg)
-![API - POST](screenshots/matrix-1.jpg)  
-_API POST matrix_
-
-## 📬 Contact
-
-If you have any questions, feel free to reach out:
-
-- **GitHub**: [Jaroslaw-Baumgart](https://github.com/Jaroslaw-Baumgart)
-- **Email**: [jaroslawbaumgart@gmail.com](mailto:jaroslawbaumgart@gmail.com)
+- Centralize API configuration using environment variables.
+- Reorganize components and project structure.
+- Improve error handling.
+- Add automated tests.
